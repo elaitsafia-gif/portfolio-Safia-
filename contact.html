@@ -99,28 +99,15 @@ a:focus-visible,button:focus-visible{outline:2px solid #141414;outline-offset:3p
 </div>
 </div>
 <!-- FORMULAIRE -->
-<form action="https://api.web3forms.com/submit" id="brief" method="POST" style="background:#FFFFFF;border-radius:28px;padding:28px;display:flex;flex-direction:column;gap:18px"><input name="access_key" type="hidden" value="VOTRE_CLE_WEB3FORMS"/>
-<input name="subject" type="hidden" value="Nouveau projet reçu depuis le portfolio"/>
-<input name="from_name" type="hidden" value="Portfolio Safia"/>
-<input id="needs" name="besoins" type="hidden" value=""/>
-<input autocomplete="off" name="botcheck" style="display:none" tabindex="-1" type="checkbox"/>
-<h2 style="margin:0;font-size:28px;font-weight:500;letter-spacing:-0.02em">Votre projet, <span class="serif" style="font-size:32px">en quelques lignes</span></h2>
-<div class="gf" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px">
-<label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500">Nom<input name="name" placeholder="Votre nom" required="" type="text"/></label>
-<label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500">Email<input name="email" placeholder="vous@exemple.com" required="" type="email"/></label>
-<label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500">Votre marque<input name="marque" placeholder="Nom, site ou compte Instagram" type="text"/></label>
-<label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500">Pour quand ?<select name="delai"><option>Choisir</option><option>Dès que possible</option><option>Dans le mois</option><option>Dans 2 à 3 mois</option><option>Pas encore défini</option></select></label>
+<div style="background:#FFFFFF;border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:20px">
+<h2 style="margin:0;font-size:28px;font-weight:500;letter-spacing:-0.02em">Écrivez-moi, <span class="serif" style="font-size:32px">tout simplement</span></h2>
+<p style="margin:0;font-size:16px;line-height:1.6;color:#5E5B55">Dites-moi en quelques lignes qui vous êtes, ce que vous voulez accomplir et ce sur quoi vous pensez que je peux vous aider : contenus, direction artistique, conseil ou accompagnement complet. Un lien vers votre Instagram ou votre site m’aide beaucoup.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+<a href="mailto:elaitsafia@gmail.com?subject=Projet%20%E2%80%94%20depuis%20ton%20portfolio" style="display:inline-flex;align-items:center;gap:14px;background:#141414;color:#FFFFFF;border-radius:999px;padding:6px 6px 6px 22px;font-size:15px;font-weight:600">Me contacter par email<span style="width:40px;height:40px;border-radius:999px;background:#DDF57E;display:inline-flex;align-items:center;justify-content:center"><svg aria-hidden="true" fill="none" height="18" stroke="#141414" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+<a href="https://www.linkedin.com/in/safia-ait-said-887b17175" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;background:#FFFFFF;border:1px solid rgba(20,20,20,.14);border-radius:999px;padding:14px 20px;font-size:15px;font-weight:600" target="_blank">M’écrire sur LinkedIn</a>
 </div>
-<div style="display:flex;flex-direction:column;gap:8px"><span style="font-size:13px;font-weight:500">Sur quoi puis-je vous aider ?</span>
-<div aria-label="Sur quoi puis-je vous aider ?" role="group" style="display:flex;gap:8px;flex-wrap:wrap"><button aria-pressed="false" data-need="Contenus &amp; réseaux sociaux" style="cursor:pointer;font-family:inherit;border-radius:999px;padding:10px 16px;font-size:14px;font-weight:500;border:1px solid rgba(20,20,20,.12);background:#FFFFFF;color:#141414" type="button">Contenus &amp; réseaux sociaux</button><button aria-pressed="false" data-need="Identité visuelle &amp; DA" style="cursor:pointer;font-family:inherit;border-radius:999px;padding:10px 16px;font-size:14px;font-weight:500;border:1px solid rgba(20,20,20,.12);background:#FFFFFF;color:#141414" type="button">Identité visuelle &amp; DA</button><button aria-pressed="false" data-need="Photo &amp; vidéo" style="cursor:pointer;font-family:inherit;border-radius:999px;padding:10px 16px;font-size:14px;font-weight:500;border:1px solid rgba(20,20,20,.12);background:#FFFFFF;color:#141414" type="button">Photo &amp; vidéo</button><button aria-pressed="false" data-need="Stratégie" style="cursor:pointer;font-family:inherit;border-radius:999px;padding:10px 16px;font-size:14px;font-weight:500;border:1px solid rgba(20,20,20,.12);background:#FFFFFF;color:#141414" type="button">Stratégie</button></div>
+<p style="margin:0;font-size:14px;color:#5E5B55">Ou directement à <a href="mailto:elaitsafia@gmail.com" style="color:#141414;font-weight:600;text-decoration:underline">elaitsafia@gmail.com</a> · Réponse sous 48 h, sans engagement.</p>
 </div>
-<label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500">Votre projet<textarea name="message" placeholder="Ex. : Je lance ma marque de cosmétiques et je veux un Instagram qui donne envie d’acheter. Je pense avoir besoin d’aide sur les visuels et le calendrier de contenus." required="" rows="5"></textarea></label>
-<label style="display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:500">Budget <span style="font-weight:400;color:#5E5B55">(optionnel)</span><input name="budget" placeholder="Ex. : 500 €, 800 € par mois, ou à définir ensemble" type="text"/></label>
-<div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
-<button style="cursor:pointer;font-family:inherit;display:inline-flex;align-items:center;gap:14px;background:#141414;color:#FFFFFF;border:0;border-radius:999px;padding:6px 6px 6px 22px;font-size:15px;font-weight:600" type="submit">Envoyer mon projet<span style="width:40px;height:40px;border-radius:999px;background:#DDF57E;display:inline-flex;align-items:center;justify-content:center"><svg aria-hidden="true" fill="none" height="18" stroke="#141414" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></button>
-<span style="font-size:13px;color:#5E5B55">Réponse sous 48 h, sans engagement.</span>
-</div><p aria-live="polite" id="status" role="status" style="margin:0;font-size:14px;font-weight:500"></p>
-</form>
 </div>
 </section>
 <footer style="max-width:1312px;margin:0 auto;padding:24px 24px 40px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:14px;color:#5E5B55">
@@ -129,29 +116,6 @@ a:focus-visible,button:focus-visible{outline:2px solid #141414;outline-offset:3p
 <span>© 2026 Safia Ait Said</span>
 </footer>
 </div>
-<script>
-(function(){
-  var form = document.getElementById('brief'), needs = document.getElementById('needs'), status = document.getElementById('status');
-  var chips = form.querySelectorAll('[data-need]');
-  function sync(){ var v = []; chips.forEach(function(c){ if (c.getAttribute('aria-pressed') === 'true') v.push(c.getAttribute('data-need')); }); needs.value = v.join(', '); }
-  chips.forEach(function(c){ c.addEventListener('click', function(){
-    var on = c.getAttribute('aria-pressed') !== 'true'; c.setAttribute('aria-pressed', on);
-    c.style.background = on ? '#DDF57E' : '#FFFFFF'; c.style.borderColor = on ? '#B8D24E' : 'rgba(20,20,20,.12)'; sync(); }); });
-  form.addEventListener('submit', function(e){
-    e.preventDefault(); sync();
-    var btn = form.querySelector('button[type=submit]'); btn.disabled = true; status.style.color = '#5E5B55'; status.textContent = 'Envoi en cours…';
-    fetch('https://api.web3forms.com/submit', { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify(Object.fromEntries(new FormData(form))) })
-    .then(function(r){ return r.json(); })
-    .then(function(d){
-      if (d.success) { form.reset(); chips.forEach(function(c){ c.setAttribute('aria-pressed', 'false'); c.style.background = '#FFFFFF'; c.style.borderColor = 'rgba(20,20,20,.12)'; });
-        status.style.color = '#2F6B12'; status.textContent = 'Merci ! Votre projet est bien envoyé. Je reviens vers vous sous 48 h.'; }
-      else { status.style.color = '#B3261E'; status.textContent = 'Oups, l’envoi n’a pas marché. Écrivez-moi directement à elaitsafia@gmail.com.'; }
-    })
-    .catch(function(){ status.style.color = '#B3261E'; status.textContent = 'Oups, l’envoi n’a pas marché. Écrivez-moi directement à elaitsafia@gmail.com.'; })
-    .finally(function(){ btn.disabled = false; });
-  });
-})();
-</script>
+
 </body>
 </html>
